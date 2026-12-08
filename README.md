@@ -4,7 +4,7 @@
 
 **Civil Mathematical Engineer** and **Master's in Data Science** graduate from [University of Chile](https://uchile.cl/english).
 
-Currently working as a **Data Engineer at In-Data**, building end-to-end data infrastructure with a high degree of autonomy, from multi-source ingestion pipelines and Airflow orchestration to relational modeling and geospatial data with PostGIS.
+Currently working as a **Data Engineer at Nubox SpA**. Previously at **In-Data**, where I built end-to-end data infrastructure with a high degree of autonomy, from multi-source ingestion pipelines and Airflow orchestration to relational modeling and geospatial data with PostGIS.
 
 I enjoy designing systems that are modular, maintainable, and solve real problems, whether that's a production pipeline integrating a dozen sources into a consolidated database, a spatial query engine for territorial analysis, or an open source tool for the remote sensing community.
 
@@ -15,11 +15,11 @@ Based in Santiago, Chile
 
 ---
 
-## 💼 What I'm Working On
+## 💼 What I've Worked On
 
-- 🔗 Integrating **heterogeneous data sources** (REST APIs, AJAX scraping, public datasets, satellite imagery) into consolidated, production-ready databases across multiple projects
-- 🗺️ Building a **PostgreSQL + PostGIS** database to consolidate real estate transactions in Chile, enabling spatial queries
-- 🔍 Developing a configurable **data observability system** with automated HTML reports and role-based alerting, backed up to AWS S3
+- 🔗 Integrated **heterogeneous data sources** (REST APIs, AJAX scraping, public datasets, satellite imagery) into consolidated, production-ready databases across multiple projects
+- 🗺️ Built a **PostgreSQL + PostGIS** database to consolidate real estate transactions in Chile, enabling spatial queries
+- 🔍 Developed a configurable **data observability system** with automated HTML reports and role-based alerting, backed up to AWS S3
 - 🛰️ Built time-series deep learning models for **construction state classification** from satellite imagery: three model variants sharing a common architecture (image encoder → LSTM → CRF), differing in their image encoder: **pixel statistics**, **Pixel Set Encoder**, and **CNN**. Unified under a base class with pluggable encoders and a shared training pipeline
 - 🕷️ Built production scrapers combining **REST APIs, Playwright interception, and stateful AJAX scraping** (ASP.NET ViewState parsing via `requests`) to extract data from sources with no public API
 
