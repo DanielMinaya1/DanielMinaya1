@@ -46,7 +46,7 @@ Built end-to-end data infrastructure with a high degree of autonomy, from multi-
 
 ## Contact
 
-[Email](mailto:dminaya@dim.uchile.cl) · [LinkedIn](https://www.linkedin.com/in/daniel-minaya-aa0674246/) · [Instagram](https://www.instagram.com/DanielMinayaVargas)
+[Email](mailto:dminaya@dim.uchile.cl) · [LinkedIn](https://www.linkedin.com/in/daniel-minaya-vargas/) · [Instagram](https://www.instagram.com/DanielMinayaVargas)
 
 <div align="center">
   <img alt="Anime" height="300" src="https://raw.githubusercontent.com/DanielMinaya1/DanielMinaya1/main/static/gifs/winter.gif" />
